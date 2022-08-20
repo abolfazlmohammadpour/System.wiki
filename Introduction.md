@@ -19,7 +19,7 @@ Include
       ├─ Console.hpp
       ├─ Convert.hpp
       ├─ System.hpp
-      └─  Type.hpp
+      └─ Type.hpp
 Source
    └─ main.cpp
 ```
