@@ -133,3 +133,21 @@ Output
 Hello Bye
 Hello Bye
 ```
+
+## Type
+
+|      DataType     |   Equals To   |       DataType       |      Equals To     |         DataType        |        Equals To       |
+|:-----------------:|:-------------:|:--------------------:|:------------------:|:-----------------------:|:----------------------:|
+|      Boolean      |      bool     |     ShortInteger     |      short int     |       LongInteger       |        long int        |
+|       Empty       |      void     |  SignedShortInteger  |  signed short int  |    SignedLongInteger    |     signed long int    |
+|       String      |  std::string  | UnsignedShortInteger | unsigned short int |   UnsignedLongInteger   |    unsigned long int   |
+|     Character     |      char     |        Integer       |         int        |     LongLongInteger     |      long long int     |
+|  SignedCharacter  |  signed char  |       SignedInt      |     signed int     |  SignedLongLongInteger  |  signed long long int  |
+| UnsignedCharacter | unsigned char |    UnsignedInteger   |    unsigned int    | UnsignedLongLongInteger | unsigned long long int |
+
+|            DataType            |  Equals To  |
+|:------------------------------:|:-----------:|
+|      FloatingPointInteger      |    float    |
+|   DoubleFloatingPointInteger   |    double   |
+| LongDoubleFloatingPointInteger | long double |
+
