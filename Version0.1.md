@@ -48,15 +48,15 @@ using namespace System;
 
 Type::Integer main(Type::Integer argc, const Type::Character *argv[])
 {
-    Console::Write("ABOLFAZL");
-    Console::Write("MOHAMMADPOUR");
+    Console::Write("Hello");
+    Console::Write("Bye");
 
     return 0;
 }
 ```
 Output
 ```
-ABOLFAZLMOHAMMADPOUR
+HelloBye
 ```
 
 ### WriteLine() : This Property Writes A String In Console And Moves The Cursor To New Line
@@ -69,8 +69,8 @@ using namespace System;
 
 Type::Integer main(Type::Integer argc, const Type::Character *argv[])
 {
-    Console::WriteLine("ABOLFAZL");
-    Console::WriteLine("MOHAMMADPOUR");
+    Console::WriteLine("Hello");
+    Console::WriteLine("Bye");
 
     return 0;
 }
@@ -78,8 +78,8 @@ Type::Integer main(Type::Integer argc, const Type::Character *argv[])
 
 Output
 ```
-ABOLFAZL
-MOHAMMADPOUR
+Hello
+Bye
 ```
 
 ### Read() : This Property Reads A String Without Space From Console And Return It
@@ -104,8 +104,8 @@ Type::Integer main(Type::Integer argc, const Type::Character *argv[])
 
 Output
 ```
-ABOLFAZL MOHAMMADPOUR
-ABOLFAZL
+Hello Bye
+Hello
 ```
 
 ### ReadLine() : This Property Reads A Line From Console And Return It
@@ -130,6 +130,6 @@ Type::Integer main(Type::Integer argc, const Type::Character *argv[])
 
 Output
 ```
-ABOLFAZL MOHAMMADPOUR
-ABOLFAZL MOHAMMADPOUR
+Hello Bye
+Hello Bye
 ```
