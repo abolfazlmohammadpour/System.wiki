@@ -108,7 +108,7 @@ ABOLFAZL MOHAMMADPOUR
 ABOLFAZL
 ```
 
-### ReadLine() : This Property Reads A Line From Console
+### ReadLine() : This Property Reads A Line From Console And Return It
 
 main.cpp
 ```c++
