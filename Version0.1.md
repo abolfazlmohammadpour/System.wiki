@@ -14,7 +14,7 @@ Source
    └─ main.cpp
 ```
 
-### Color.hpp : 
+### Color.hpp
 
 This File Contains A Class With Color Name In System Namespace. Inside Of Color Class There Are Many Properties For Change Color Of Console.
 
