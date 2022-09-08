@@ -133,6 +133,7 @@ Output
 Hello Bye
 Hello Bye
 ```
+---
 
 ## Type
 
@@ -150,4 +151,85 @@ Hello Bye
 |      FloatingPointInteger      |    float    |
 |   DoubleFloatingPointInteger   |    double   |
 | LongDoubleFloatingPointInteger | long double |
+
+---
+
+## Convert
+
+### ToLowerCase() : This Property Convert All Of Letters From The Input String To LowerCase And Return It
+
+main.cpp
+```c++
+#include "./../Include/System/System.hpp"
+
+using namespace System;
+
+Type::Integer main(Type::Integer argc, const Type::Character *argv[])
+{
+    Console::WriteLine(Convert::ToLowerCase("HELLO"));
+    Console::WriteLine(Convert::ToLowerCase("Bye"));
+
+    return 0;
+}
+```
+
+Output
+```
+hello
+bye
+```
+
+### ToUpperCase() : This Property Converts All Of Letters From The Input String To UpperCase And Return It
+
+main.cpp
+```c++
+#include "./../Include/System/System.hpp"
+
+using namespace System;
+
+Type::Integer main(Type::Integer argc, const Type::Character *argv[])
+{
+    Console::WriteLine(Convert::ToUpperCase("HELLO"));
+    Console::WriteLine(Convert::ToUpperCase("Bye"));
+
+    return 0;
+}
+```
+
+Output
+```
+HELLO
+BYE
+```
+
+### ToBoolean() : This Property Converts Number From The Input String To Boolean Value And Return It (0 : false , 1 : true)
+
+main.cpp
+```c++
+#include "./../Include/System/System.hpp"
+
+using namespace System;
+
+Type::Integer main(Type::Integer argc, const Type::Character *argv[])
+{
+    Type::SignedInteger NumberOne = 0;
+    Type::UnsignedInteger NumberTwo = 1383;
+
+    std::cout << Convert::ToBoolean(NumberOne) << std::endl;
+    std::cout << Convert::ToBoolean(NumberTwo) << std::endl;
+
+    return 0;
+}
+```
+
+Output
+```
+0
+1
+```
+
+---
+
+## Color 
+
 
