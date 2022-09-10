@@ -53,3 +53,58 @@ Output
 ```
 
 ---
+
+## Console
+
+New Or Edited Properties 
+
+### Write() : This Property Writes Any DataType In Console
+
+main.cpp
+```c++
+#include "./../Include/System/System.hpp"
+
+using namespace System;
+
+Type::Integer main(Type::Integer argc, const Type::Character *argv[])
+{
+    Console::Write("I Was Born In : ");
+    Console::Write(2004);
+
+    return 0;
+}
+```
+
+Output
+```
+I Was Born In : 2004
+```
+
+### WriteLine() : This Property Write Any DataType In Console And Move Cursor To New Line
+
+main.cpp
+```c++
+#include "./../Include/System/System.hpp"
+
+using namespace System;
+
+Type::Integer main(Type::Integer argc, const Type::Character *argv[])
+{
+    Type::Integer Integer = 0;
+    Type::String String = "String";
+
+    Console::WriteLine(Integer);
+    Console::WriteLine(String);
+
+    return 0;
+}
+```
+
+Output
+```
+0
+String
+```
+
+---
+
