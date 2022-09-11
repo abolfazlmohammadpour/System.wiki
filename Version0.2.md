@@ -108,3 +108,34 @@ String
 
 ---
 
+## Type
+
+New Or Edited Version
+
+|    Property   |                   Description                   |      Property     |                     Description                    |
+|:-------------:|:-----------------------------------------------:|:-----------------:|:--------------------------------------------------:|
+|  CharMinValue |     Minumum Numeric Value Of Character Type     |  ShortIntMinValue |     Minimum Numeric Value Of ShortInteger Type     |
+|  CharMaxValue |     Maximum Numeric Value Of Character Type     |  ShortIntMaxValue |     Maximum Numeric Value Of ShortInteger Type     |
+| SCharMinValue |  Minumum Numeric Value Of SignedCharactter Type | SShortIntMinValue |  Minimum Numeric Value Of SignedShortInteger Type  |
+| SCharMaxValue |  Maximum Numeric Value Of SignedCharacter Type  | SShortIntMaxValue |  Maximum Numeric Value Of SignedShortInteger Type  |
+| UCharMinValue | Minimum Numeric Value Of UnsignedCharacter Type | UShortIntMinValue | Minimum Numeric Value Of UnsignedShortInteger Type |
+| UCharMaxValue | Maximum Numeric Value Of UnsignedCharacter Type | UShortIntMaxValue | Maximum Numeric Value Of UnsignedShortInteger Type |
+
+|   Property   |                  Description                  |     Property     |                    Description                    |
+|:------------:|:---------------------------------------------:|:----------------:|:-------------------------------------------------:|
+|  IntMinValue |     Minumum Numeric Value Of Integer Type     |  LongIntMinValue |     Minimum Numeric Value Of LongInteger Type     |
+|  IntMaxValue |     Maximum Numeric Value Of Integer Type     |  LongIntMaxValue |     Maximum Numeric Value Of LongInteger Type     |
+| SIntMinValue |  Minumum Numeric Value Of SignedInteger Type  | SLongIntMinValue |  Minimum Numeric Value Of SignedLongInteger Type  |
+| SIntMaxValue |  Maximum Numeric Value Of SignedInteger Type  | SLongIntMaxValue |  Maximum Numeric Value Of SignedLongInteger Type  |
+| UIntMinValue | Minimum Numeric Value Of UnsignedInteger Type | ULongIntMinValue | Minimum Numeric Value Of UnsignedLongInteger Type |
+| UIntMaxValue | Maximum Numeric Value Of UnsignedInteger Type | ULongIntMaxValue | Maximum Numeric Value Of UnsignedLongInteger Type |
+
+|       Property       |                      Description                      |
+|:--------------------:|:-----------------------------------------------------:|
+|  LongLongIntMinValue |     Minumum Numeric Value Of LongLongInteger Type     |
+|  LongLongIntMaxValue |     Maximum Numeric Value Of LongLongInteger Type     |
+| SLongLongIntMinValue |  Minumum Numeric Value Of SignedLongLongInteger Type  |
+| SLongLongIntMaxValue |  Maximum Numeric Value Of SignedLongLongInteger Type  |
+| ULongLongIntMinValue | Minimum Numeric Value Of UnsignedLongLongInteger Type |
+| ULongLongIntMaxValue | Maximum Numeric Value Of UnsignedLongLongInteger Type |
+
