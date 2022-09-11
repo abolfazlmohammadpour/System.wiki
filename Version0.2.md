@@ -139,3 +139,91 @@ New Or Edited Version
 | ULongLongIntMinValue | Minimum Numeric Value Of UnsignedLongLongInteger Type |
 | ULongLongIntMaxValue | Maximum Numeric Value Of UnsignedLongLongInteger Type |
 
+---
+
+## Convert
+
+New Or Edited Properties
+
+### ToBoolean() : This Property Converts Any DataType To Boolean DataType And Return It (0 Is Equal To false And 1 Is Equal To True)
+
+main.cpp
+```c++
+#include "./../Include/System/System.hpp"
+
+using namespace System;
+
+Type::Integer main(Type::Integer argc, const Type::Character *argv[])
+{
+    Type::Boolean True = true;
+    Type::Boolean False = false;
+    Type::Integer IntegerTrue = 10;
+    Type::Integer IntegerFalse = 0;
+
+    Console::WriteLine(Convert::ToBoolean(True));
+    Console::WriteLine(Convert::ToBoolean(False));
+    Console::WriteLine(Convert::ToBoolean(IntegerTrue));
+    Console::WriteLine(Convert::ToBoolean(IntegerFalse));
+
+    return 0;
+}
+```
+
+Output
+```
+1
+0
+1
+0
+```
+
+### ToString() : This Property Converts Any DataType To String DataType And Return It
+
+main.cpp
+```c++
+#include "./../Include/System/System.hpp"
+
+using namespace System;
+
+Type::Integer main(Type::Integer argc, const Type::Character *argv[])
+{
+    Type::Integer Integer = 1383;
+
+    Console::WriteLine(Convert::ToString(Integer));
+
+    return 0;
+}
+```
+
+Output
+```
+1383
+```
+
+### StringReverse() : This Property Reverses A String And Return It
+
+main.cpp
+```c++
+#include "./../Include/System/System.hpp"
+
+using namespace System;
+
+Type::Integer main(Type::Integer argc, const Type::Character *argv[])
+{
+    Type::String String = "String";
+
+    Console::WriteLine(String);
+    Console::WriteLine(Convert::StringReverse(String));
+
+    return 0;
+}
+```
+
+Output
+```
+String
+gnirtS
+```
+
+
+
